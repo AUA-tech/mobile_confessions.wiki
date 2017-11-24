@@ -23,5 +23,4 @@ Let's continue:
 The response will contain your profile id under id field. We will need it in the next step
 * 1.8 Now, insert id from 1.7 instead {account_id} and insert access_token from 1.6 instead {long_lived_access_token} https://graph.facebook.com/v2.10/{account_id}/accounts?access_token={long_lived_access_token}
 * 1.9 now you should get a response with data array ( I really hope you're a CS student :D). You should find AUA Confessions page, and under it there should be written access_token. Send me that access_token :D 
-### Congratulations! First part is done!
-Now we should set the google docs, so that google docs will send us the confession anytime it will be submitted. We can use it for 
+### Congratulations!
