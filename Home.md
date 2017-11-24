@@ -1,6 +1,4 @@
-Hello Admin! This is something that should take ~30 mins ( if everything goes smooth )
-We need to setup a few things:
-1. Get User Short-Lived Access Token
+1 Get User Short-Lived Access Token
 
 1.0 **You should be logged in FB as an admin user of AUA Confessions page**
 1.1. Go to the [Graph API Explorer](https://developers.facebook.com/tools/explorer/).
