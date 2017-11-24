@@ -1,8 +1,8 @@
 Get User Short-Lived Access Token
 
-1 **You should be logged in FB as an admin user of AUA Confessions page**
-2 Go to the [Graph API Explorer](https://developers.facebook.com/tools/explorer/).
-3 Select the "AUA Confessions" application you want to get the access token for (in the "Application" drop-down menu, not the "My Apps" menu).
+* **You should be logged in FB as an admin user of AUA Confessions page**
+* Go to the [Graph API Explorer](https://developers.facebook.com/tools/explorer/).
+* Select the "AUA Confessions" application you want to get the access token for (in the "Application" drop-down menu, not the "My Apps" menu).
 4 Click "Get Token" > "Get User Access Token".
 5 Click "Get Access Token".
 6 Grant access from a Facebook account that has access to manage the target page.
